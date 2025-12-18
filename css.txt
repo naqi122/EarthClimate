@@ -1,0 +1,323 @@
+index.html
+ body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #007bff;
+            position: fixed;
+            width: 100%;
+            z-index: 999;
+            top: 0;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .jumbotron {
+            background-color: #e9ecef;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-body i {
+            color: #007bff;
+            transition: color 0.3s ease;
+        }
+
+        .card:hover .card-body i {
+            color: #0056b3;
+        }
+
+        footer {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        .carousel-item img {
+            height: 400px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 768px) {
+            .jumbotron {
+                padding: 2rem 1rem;
+            }
+
+            .card {
+                margin-bottom: 1.5rem;
+            }
+
+            .navbar {
+                padding: 0.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-brand {
+                font-size: 1.2rem;
+            }
+
+            .display-4 {
+                font-size: 1.5rem;
+            }
+        }
+
+
+
+login.html
+body {
+            background-color: #f8f9fa;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Set minimum height for body to push footer down */
+        }
+
+        .navbar {
+            background-color: #007bff;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999; /* Keep navbar above other content */
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .login-container {
+            max-width: 400px;
+            margin: 100px auto; /* Center the login container */
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 80px; /* Space below the navbar */
+        }
+
+        footer {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            margin-top: auto; /* Push footer to the bottom */
+        }
+
+        footer a {
+            color: white;
+        }
+
+
+
+notifications.html
+ body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #007bff;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        footer {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: white; /* Changed footer links to white */
+        }
+
+        .card {
+            height: 100%; /* Ensure all cards have the same height */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+            border: none; /* Remove card border */
+            overflow: hidden; /* Hide overflow for rounded corners */
+        }
+
+        .card:hover {
+            transform: scale(1.05); /* Slightly increase size on hover */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Add shadow for depth */
+        }
+
+        .card-img-top {
+            height: 200px; /* Set a fixed height for the images */
+            object-fit: cover; /* Make sure images cover the space */
+            transition: transform 0.3s ease; /* Smooth transition for image */
+        }
+
+        .card:hover .card-img-top {
+            transform: scale(1.1); /* Zoom in image on hover */
+        }
+
+        .container {
+            margin-top: 100px; /* Add space from fixed navbar */
+        }
+
+        @media (max-width: 768px) {
+            .card-img-top {
+                height: 150px; /* Adjust height for smaller screens */
+            }
+        }
+
+
+
+predict.html
+ body {
+            background-color: #f8f9fa;
+            margin-bottom: 80px; /* Space for footer */
+        }
+
+        .navbar {
+            background-color: #007bff;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 999;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .jumbotron {
+            background-color: #e9ecef;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-top: 80px; /* Prevent overlap with navbar */
+        }
+
+        footer {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        footer a {
+            color: white;
+        }
+
+        .form-control {
+            height: 50px; /* Adjust height for better appearance */
+        }
+
+        .custom-select {
+            border-radius: 5px;
+        }
+
+        /* Style for the submit button */
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+
+        @media (max-width: 768px) {
+            .navbar-brand {
+                font-size: 1.2rem;
+            }
+
+            .jumbotron {
+                padding: 1.5rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar {
+                padding: 0.5rem;
+            }
+
+            .jumbotron h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+
+
+visualization.html
+body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #007bff;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        footer {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: white; /* Changed footer links to white */
+        }
+
+        .jumbotron {
+            background-color: #e9ecef;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 2rem; /* Padding for jumbotron */
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s ease; /* Smooth transition */
+        }
+
+        .card:hover {
+            transform: scale(1.05); /* Slightly increase size on hover */
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem; /* Space between form groups */
+        }
+
+
+
+
+
+
+
+
